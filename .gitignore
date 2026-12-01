@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+venv/
+.env
+.env.local
+.venv
+
+# Database
+*.db
+*.sqlite3
+*.sqlite
+
+# FastAPI / Uvicorn
+*.log
+instance/
+
+# Frontend (Vite/Vue/React)
+frontend/dist/
+frontend/node_modules/
+*.tgz
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

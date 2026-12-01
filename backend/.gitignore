@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.distribute/
+build/
+develop-eggs/
+ eggs/
+.eggs/
+lib/
+part/
+sdist/
+wheel/
+venv/
+.env
+.env.local
+.venv
+
+# Virtual Environment
+venv/
+ENV/
+.env/
+
+# Database
+*.db
+*.sqlite3
+*.sqlite
+
+# FastAPI / Uvicorn
+*.log
+instance/
+
+# Frontend (Vite/Vue/React)
+dist/
+node_modules/
+*.tgz
+
+# Artifacts
+!.claude/
+
+# Environment variables (already covered by .env above)
+# End of .gitignore
